@@ -64,7 +64,7 @@ If route to controller is already known, routes of above four prefixes are alrea
 
 A new node plugs on with ethernet switch and wants to join local NDN network with a flat-ID `alice`. Another node with flat-ID `bob` has already joined and been configured. `bob` is only reachable through IP unicast and operating at `udp4://192.168.99.157:6363`. Its connectivity information is registered on Controller's NDND RV service. 
 
-With knowing Controller is reachable via L2 multicast and following the self-learning steps, the new coming node first sends out Discovery Interest for `/ndn/sign-on` to Ethernet multicast face, and then learns that Controller operates on `f0:18:98:81:d8:1f`. Unicast face and route for `/ndn/sign-on` are added. After that, non-discovery Interest brings back the trust anchor `/ndn-plugnplay/KEY`
+With knowing Controller is reachable via L2 multicast and following the self-learning steps, the new coming node first sends out Discovery Interest for `/ndn/sign-on` to Ethernet multicast face, and then learns that Controller operates on `f0:18:98:81:d8:1f`. Unicast face and route for `/ndn/sign-on` are added. After that, non-Discovery Interest brings back the trust anchor `/ndn-plugnplay/KEY`
 
 ```
 Certificate name:
