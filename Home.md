@@ -1,6 +1,6 @@
 # **ndn-plugnplay**
 
-This repo serves the purpose of facilating the development of NDN application, and ease the configuration of NDN entity. It assumes a **small**, **trusted** network with no attackers. A local controller is invovled here.
+This repo serves the purpose of faciliating the development of NDN application, and easing the configuration of NDN entity. It assumes a **small**, **trusted** network with no attackers. A local controller is invovled here.
 
 --------------
 
