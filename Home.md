@@ -22,7 +22,7 @@ Controller is either within the range of L2 multcast, or can be reachable throug
 
 ### Certificate
 
-After trust anchor installed, new coming node has already learned root prefix of this network. It then generates a one component long flat ID, indicating the identifier it wants to use inside the network and assembly an certificate request Interest named `/<root-prefix>/cert/<flat-ID>/<nonce>`. This interest is either broadcast to all faces, or unicast to controller if unicast face to controller is pre-established in previous steps.
+After trust anchor installed, new coming node has already learned root prefix of this network. It then generates a one component long flat ID, indicating the identifier it wants to use inside the network and expresses a certificate request Interest named `/<root-prefix>/cert/<flat-ID>/<nonce>`. This interest is either broadcast to all faces, or unicast to controller if unicast face to controller is pre-established in previous steps.
 
 Controller receives this Interest, and generates the identity `/<root-prefix>/<flat-ID>` as well as anchor-signed certificate. Newly generated certificate is exported as [safebag](https://named-data.net/doc/ndn-cxx/current/specs/safe-bag.html) containing encrypted private key. Password for safebag encryption and decryption is pre-shared with default setting `"1234"`. Exported safebag is encoded into Data content in order to reply corresponding certificate request Interests.
 
