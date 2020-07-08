@@ -16,7 +16,7 @@ A new node who wants to join the NDN network first sends out Interest `/ndn/sign
 
 ##### Controller Connectivity
 
-Controller is either within the range of L2 multcast, or can be reachable through IP unicast. In the second case, controller's connectivity information should be pre-shared, in order for new nodes constructing unicast face and setting up corresponding route to it.
+Controller is either within the range of L2 multcast, or can be reachable through IP unicast. In the second case, controller's connectivity information should be pre-shared, in order for new nodes constructing unicast face and route to it.
 
 
 
